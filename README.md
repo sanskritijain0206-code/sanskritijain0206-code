@@ -45,7 +45,6 @@ const sanskriti = {
 🏆 **1st Place** — RoboSoccer<br/><br/>
 🏆 **1st Place** — College Hackathon (Kickstart)<br/><br/>
 🚁 **Top 74 in India** — IRoC-U 2026<br/><br/>
-🔧 **Inventory Lead** — Robotics Club<br/><br/>
 🤖 **Member** — Robotics & AI/ML Club
 
 </td>
