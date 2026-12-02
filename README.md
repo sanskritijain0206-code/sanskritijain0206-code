@@ -147,16 +147,12 @@ Compares ride fares and suggests optimized travel options.
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sanskritijain0206-code&show_icons=true&bg_color=fff7fa&title_color=c2648f&icon_color=d6729c&text_color=4a3b42&ring_color=e893b4&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskritijain0206-code&layout=compact&bg_color=fff7fa&title_color=c2648f&text_color=4a3b42&hide_border=true&langs_count=6" />
+  <img height="180" src="./profile-stats/stats.svg" alt="GitHub stats" />
+  <img height="180" src="./profile-stats/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sanskritijain0206-code&hide_border=true&background=FFF7FA&ring=E893B4&fire=D6729C&currStreakLabel=C2648F&sideLabels=4A3B42&currStreakNum=4A3B42&sideNums=4A3B42&dates=8A7A80&stroke=F8C8DC" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanskritijain0206-code&bg_color=fff7fa&color=4a3b42&title_color=c2648f&line=e893b4&point=c2648f&area_color=f8c8dc&hide_border=true&area=true" />
+  <img src="https://streak-stats.demolab.com?user=sanskritijain0206-code&hide_border=true&background=FFF7FA&ring=E893B4&fire=D6729C&currStreakLabel=C2648F&sideLabels=4A3B42&currStreakNum=4A3B42&sideNums=4A3B42&dates=8A7A80&stroke=F8C8DC" alt="GitHub streak" />
 </p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=f8c8dc&height=2" width="100%"/></p>
