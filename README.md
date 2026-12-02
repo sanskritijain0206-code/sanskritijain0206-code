@@ -16,9 +16,13 @@
 
 ## About Me
 
-I am a B.Tech Computer Science student at **Newton School of Technology, Bengaluru**, focused on full stack development, robotics, and AI-driven applications. I enjoy building complete, real-world products, from responsive web interfaces and secure backend APIs to autonomous systems that bring software and hardware together.
+I am a B.Tech Computer Science student at **Newton School of Technology, Bengaluru**, who builds at the intersection of **software engineering and robotics**. I enjoy taking ideas from concept to working product, whether that is a full stack web application or an autonomous system running on real hardware.
 
-I am currently strengthening my backend and system-level skills, and I am seeking a **software engineering internship at a product-based technology company**.
+- **Software Engineering:** I build web applications with React, Next.js and TypeScript, design REST APIs with JWT authentication, and work with PostgreSQL, MongoDB and Supabase, using Docker and AWS for deployment.
+- **Robotics & Autonomous Systems:** As part of an 8-member team, I worked on an autonomous drone landing and docking system that placed in the **Top 74 teams in India at IRoC-U 2026**, integrating Python and C++ software with Arduino-based hardware and sensors.
+- **Problem Solving:** A strong foundation in data structures, algorithms, OOP and DBMS, proven through first-place finishes at a RoboSoccer competition and a college hackathon.
+
+I am currently deepening my backend and system-level skills, and I am open to **software engineering and robotics internships** where I can contribute to real products and learn from experienced teams.
 
 <table>
 <tr>
