@@ -11,8 +11,6 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/sanskriti-jain0206"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://leetcode.com/u/sanskritij026"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-  <a href="https://codeforces.com/profile/sanskritijain0206"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
   <a href="mailto:sanskritijain0307@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=sanskritijain0206-code&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS"/>
 </p>
@@ -98,7 +96,7 @@ const sanskriti = {
   <img src="https://img.shields.io/badge/DSA-8b5cf6?style=for-the-badge&logo=thealgorithms&logoColor=white"/>
   <img src="https://img.shields.io/badge/OOP-6366f1?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/DBMS-0ea5e9?style=for-the-badge&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ADA-ec4899?style=for-the-badge&logo=codeforces&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ADA-ec4899?style=for-the-badge&logo=wolframmathematica&logoColor=white"/>
 </p>
 
 ---
