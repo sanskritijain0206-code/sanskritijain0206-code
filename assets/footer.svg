@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif">
+  <rect width="999" height="89" x=".5" y=".5" rx="14" fill="#14111c" stroke="#f4a7c0" stroke-opacity=".25"/>
+  <circle cx="262" cy="45" r="4" fill="#f4a7c0">
+    <animate attributeName="r" values="4;7;4" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;.4;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="510" y="51" text-anchor="middle" font-size="17" fill="#e6dce2">Thanks for visiting —
+    <tspan fill="#f8c8dc" font-weight="600">let's build something together.</tspan></text>
+</svg>

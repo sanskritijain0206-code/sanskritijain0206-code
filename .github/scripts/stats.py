@@ -6,8 +6,8 @@ USER = os.environ["USERNAME"]
 TOKEN = os.environ["GITHUB_TOKEN"]
 OUT = "profile-stats"
 
-BG, TITLE, TEXT, MUTED, ACCENT = "#fff7fa", "#c2648f", "#4a3b42", "#8a7a80", "#e893b4"
-BARS = ["#d6729c", "#e893b4", "#f4b6cc", "#c2648f", "#f8c8dc", "#b9789a"]
+BG, TITLE, TEXT, MUTED, ACCENT = "#14111c", "#f8c8dc", "#e6dce2", "#9a8f96", "#f4a7c0"
+BARS = ["#f8c8dc", "#f4a7c0", "#d68aa8", "#b9789a", "#8f5f78", "#cdb8c3"]
 
 def gql(query, variables):
     req = urllib.request.Request(
@@ -68,8 +68,8 @@ W, H = 420, 210
 
 def card(title, body):
     return (f"<svg xmlns='http://www.w3.org/2000/svg' width='{W}' height='{H}' viewBox='0 0 {W} {H}' {FONT}>"
-            f"<style>.f{{opacity:0;animation:in .6s ease forwards}}@keyframes in{{to{{opacity:1}}}}</style>"
-            f"<rect width='{W}' height='{H}' rx='10' fill='{BG}' stroke='#f8c8dc'/>"
+            f"<style>.f{{opacity:0;animation:in .6s ease forwards}}@keyframes in{{to{{opacity:1}}}}.g{{transform-origin:24px 0;transform:scaleX(0);animation:gr 1.4s .3s cubic-bezier(.2,.8,.2,1) forwards}}@keyframes gr{{to{{transform:scaleX(1)}}}}</style>"
+            f"<rect width='{W}' height='{H}' rx='10' fill='{BG}' stroke='#f4a7c0' stroke-opacity='.25'/>"
             f"<text x='24' y='36' font-size='17' font-weight='600' fill='{TITLE}'>{escape(title)}</text>"
             f"{body}</svg>")
 
@@ -86,7 +86,7 @@ for i, (name, size) in enumerate(top):
     w = (W - 48) * size / total
     bar += f"<rect x='{x:.1f}' y='54' width='{w:.1f}' height='10' fill='{BARS[i]}'/>"
     x += w
-bar = f"<clipPath id='c'><rect x='24' y='54' width='{W-48}' height='10' rx='5'/></clipPath><g clip-path='url(#c)'>{bar}</g>"
+bar = f"<clipPath id='c'><rect x='24' y='54' width='{W-48}' height='10' rx='5'/></clipPath><rect x='24' y='54' width='{W-48}' height='10' rx='5' fill='#231d2b'/><g clip-path='url(#c)'><g class='g'>{bar}</g></g>"
 legend = ""
 for i, (name, size) in enumerate(top):
     col, row = i % 2, i // 2

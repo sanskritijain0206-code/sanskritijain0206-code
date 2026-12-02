@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="8" viewBox="0 0 1000 8">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#f4a7c0" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#f4a7c0" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f4a7c0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="dot"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#f8c8dc"/><stop offset="1" stop-color="#f8c8dc" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect y="3.5" width="1000" height="1" fill="url(#g)"/>
+  <ellipse cy="4" rx="40" ry="3" fill="url(#dot)">
+    <animate attributeName="cx" values="-40;1040" dur="4s" repeatCount="indefinite"/>
+  </ellipse>
+</svg>
