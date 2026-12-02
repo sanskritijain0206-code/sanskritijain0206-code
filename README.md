@@ -90,7 +90,7 @@ const sanskriti = {
 
 <p align="center"><b>🤖 Robotics & Tools</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=arduino,opencv,ros,git,github,vscode,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=arduino,git,github,vscode,linux&theme=dark" />
 </p>
 
 <p align="center"><b>📚 CS Fundamentals</b></p>
