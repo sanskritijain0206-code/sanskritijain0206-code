@@ -1,25 +1,22 @@
-<!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffafcc,50:ff4d9d,100:b5179e&height=240&section=header&text=Sanskriti%20Jain&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9C%A8%20Full%20Stack%20%E2%80%A2%20Robotics%20%E2%80%A2%20AI%20%E2%9C%A8&descAlignY=58&descSize=20" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fdeef3,50:f8c8dc,100:f4b6cc&height=220&section=header&text=Sanskriti%20Jain&fontSize=58&fontColor=4a3b42&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%20%7C%20%20Robotics%20%20%7C%20%20AI&descAlignY=58&descSize=18" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sanskritijain0206-code">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF4FA3&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Sanskriti+%F0%9F%92%96;CS+Student+%40+Newton+School+of+Technology;Full+Stack+Developer+%F0%9F%92%BB;Robotics+%26+AI+Enthusiast+%F0%9F%A4%96;Building+drones+that+land+themselves+%F0%9F%9A%81" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&pause=1200&color=C2648F&center=true&vCenter=true&width=700&lines=Computer+Science+Student+at+Newton+School+of+Technology;Full+Stack+Developer;Robotics+%26+AI+Enthusiast;Building+real-world+software+%2B+hardware+systems" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/sanskriti-jain0206"><img src="https://img.shields.io/badge/LinkedIn-ff4fa3?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:sanskritijain0307@gmail.com"><img src="https://img.shields.io/badge/Gmail-ff79c6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=sanskritijain0206-code&style=for-the-badge&color=ff4fa3&label=PROFILE+VIEWS"/>
+  <a href="https://linkedin.com/in/sanskriti-jain0206"><img src="https://img.shields.io/badge/LinkedIn-F8C8DC?style=for-the-badge&logo=linkedin&logoColor=4a3b42"/></a>
+  <a href="mailto:sanskritijain0307@gmail.com"><img src="https://img.shields.io/badge/Email-F8C8DC?style=for-the-badge&logo=gmail&logoColor=4a3b42"/></a>
+  <img src="https://komarev.com/ghpvc/?username=sanskritijain0206-code&style=for-the-badge&color=d6729c&label=PROFILE+VIEWS"/>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=f8c8dc&height=2" width="100%"/></p>
 
-## 💗 About Me
+## About Me
 
-> I am a Computer Science student passionate about building real-world systems in web development, robotics, and AI-based applications. I enjoy turning ideas into working products and working on systems that combine **software + hardware**.
+I am a Computer Science student passionate about building real-world systems in web development, robotics, and AI-based applications. I enjoy turning ideas into working products and working on systems that combine **software + hardware**.
 
 <table>
 <tr>
@@ -27,156 +24,150 @@
 
 ```js
 const sanskriti = {
-  location:   "Bengaluru, India 🇮🇳",
+  location:   "Bengaluru, India",
   education:  "B.Tech CSE @ Newton School of Technology",
   focus:      ["Full Stack Development", "DSA", "Autonomous Robotics"],
   roles:      ["Robotics & AI Enthusiast", "Full Stack Developer", "Problem Solver"],
   stack:      ["Next.js", "TypeScript", "Supabase", "Docker", "AWS"],
   learning:   ["Node.js", "Backend Development"],
   hardware:   ["Arduino", "Computer Vision"],
-  goal:       "Internship at a top product-based tech company 🎯",
+  goal:       "Internship at a top product-based tech company",
   reachMe:    "sanskritijain0307@gmail.com"
 };
 ```
 
 </td>
-<td width="40%" align="center">
+<td width="40%" valign="top">
 
-🏆 **1st Place** — RoboSoccer<br/><br/>
-🏆 **1st Place** — College Hackathon (Kickstart)<br/><br/>
-🚁 **Top 74 in India** — IRoC-U 2026<br/><br/>
-🤖 **Member** — Robotics & AI/ML Club
+**Achievements**
+
+- **1st Place** — RoboSoccer Competition
+- **1st Place** — College Hackathon (Kickstart)
+- **Top 74 Teams in India** — IRoC-U 2026
+- **Member** — Robotics & AI/ML Club
 
 </td>
 </tr>
 </table>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=f8c8dc&height=2" width="100%"/></p>
 
-## 🌸 Tech Arsenal
+## Tech Stack
 
-<p align="center"><b>💻 Languages</b></p>
+<p align="center"><b>Languages</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,html,css&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,html,css&theme=light" />
   <br/>
-  <img src="https://img.shields.io/badge/SQL-ff4fa3?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-F8C8DC?style=for-the-badge&logo=postgresql&logoColor=4a3b42"/>
 </p>
 
-<p align="center"><b>🎨 Frontend & Design</b></p>
+<p align="center"><b>Frontend & Design</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,figma&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,figma&theme=light" />
 </p>
 
-<p align="center"><b>⚙️ Backend & APIs</b> <sub>(Node.js — currently learning)</sub></p>
+<p align="center"><b>Backend & APIs</b> <sub>(Node.js — currently learning)</sub></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,firebase&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=nodejs,firebase&theme=light" />
   <br/>
-  <img src="https://img.shields.io/badge/REST_APIs-ff69b4?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JWT_Auth-c2185b?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_APIs-F8C8DC?style=for-the-badge&logo=postman&logoColor=4a3b42"/>
+  <img src="https://img.shields.io/badge/JWT_Auth-F8C8DC?style=for-the-badge&logo=jsonwebtokens&logoColor=4a3b42"/>
 </p>
 
-<p align="center"><b>🗄️ Databases</b></p>
+<p align="center"><b>Databases</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase&theme=light" />
 </p>
 
-<p align="center"><b>☁️ DevOps & Cloud</b></p>
+<p align="center"><b>DevOps & Cloud</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,aws,npm&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=docker,aws,npm&theme=light" />
 </p>
 
-<p align="center"><b>🤖 Robotics & Tools</b></p>
+<p align="center"><b>Robotics & Tools</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=arduino,git,github,vscode,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=arduino,git,github,vscode,linux&theme=light" />
 </p>
 
-<p align="center"><b>📚 CS Fundamentals</b></p>
+<p align="center"><b>CS Fundamentals</b></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/DSA-ff4fa3?style=for-the-badge&logo=thealgorithms&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OOP-ff69b4?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DBMS-e0408f?style=for-the-badge&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ADA-c2185b?style=for-the-badge&logo=wolframmathematica&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DSA-F8C8DC?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OOP-F8C8DC?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/DBMS-F8C8DC?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ADA-F8C8DC?style=for-the-badge"/>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=f8c8dc&height=2" width="100%"/></p>
 
-## 💫 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 💬 NexTalk
+### NexTalk
 Real-time collaborative web platform for user interaction in a shared digital space.
 
 - Responsive UI with HTML, CSS & JavaScript
 - Focused on clean UX and smooth interaction
 - Backend integration & deployment underway
 
-![status](https://img.shields.io/badge/Frontend-Done-ff79c6?style=flat-square)
-![status](https://img.shields.io/badge/Backend_%26_Deploy-In_Progress-ffafcc?style=flat-square)
+![status](https://img.shields.io/badge/Frontend-Done-F4B6CC?style=flat-square)
+![status](https://img.shields.io/badge/Backend_%26_Deploy-In_Progress-FDEEF3?style=flat-square)
 
-<a href="https://github.com/sanskritijain0206-code/NexTalk"><img src="https://img.shields.io/badge/View_Repo-ff4fa3?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/sanskritijain0206-code/NexTalk"><img src="https://img.shields.io/badge/View_Repo-F8C8DC?style=for-the-badge&logo=github&logoColor=4a3b42"/></a>
 
 </td>
 <td width="33%" valign="top">
 
-### 🚁 IRoC-U 2026
+### IRoC-U 2026
 Autonomous drone landing & docking system, built with an 8-member team.
 
 - Python, ROS, Arduino, sensors & C++
 - Real-time hardware + software integration
 
-![badge](https://img.shields.io/badge/Top_74_Teams-India-ff4fa3?style=flat-square)
-![badge](https://img.shields.io/badge/Robotics-Autonomy-c2185b?style=flat-square)
+![badge](https://img.shields.io/badge/Top_74_Teams-India-F4B6CC?style=flat-square)
+![badge](https://img.shields.io/badge/Robotics-Autonomy-FDEEF3?style=flat-square)
 
 </td>
 <td width="33%" valign="top">
 
-### 🗺️ Smart Fare Optimization
+### Smart Fare Optimization
 Compares ride fares and suggests optimized travel options.
 
 - Tackles real-world travel cost optimization
 - Focus on APIs + intelligent routing logic
 
-![status](https://img.shields.io/badge/Status-In_Progress-ffafcc?style=flat-square)
+![status](https://img.shields.io/badge/Status-In_Progress-FDEEF3?style=flat-square)
 
 </td>
 </tr>
 </table>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=f8c8dc&height=2" width="100%"/></p>
 
-## 📊 GitHub Stats 💕
+## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sanskritijain0206-code&show_icons=true&bg_color=1a0010&title_color=ff4fa3&icon_color=ff79c6&text_color=ffd6e8&ring_color=ff4fa3&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskritijain0206-code&layout=compact&bg_color=1a0010&title_color=ff4fa3&icon_color=ff79c6&text_color=ffd6e8&ring_color=ff4fa3&hide_border=true&langs_count=6" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sanskritijain0206-code&show_icons=true&bg_color=fff7fa&title_color=c2648f&icon_color=d6729c&text_color=4a3b42&ring_color=e893b4&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskritijain0206-code&layout=compact&bg_color=fff7fa&title_color=c2648f&text_color=4a3b42&hide_border=true&langs_count=6" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sanskritijain0206-code&hide_border=true&background=1A0010&ring=FF4FA3&fire=FF79C6&currStreakLabel=FF4FA3&sideLabels=FFB3D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFB3D9&stroke=FF4FA3" />
+  <img src="https://streak-stats.demolab.com?user=sanskritijain0206-code&hide_border=true&background=FFF7FA&ring=E893B4&fire=D6729C&currStreakLabel=C2648F&sideLabels=4A3B42&currStreakNum=4A3B42&sideNums=4A3B42&dates=8A7A80&stroke=F8C8DC" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanskritijain0206-code&bg_color=1a0010&color=ffb3d9&title_color=ff4fa3&line=ff4fa3&point=ffffff&area_color=ff4fa3&hide_border=true&area=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanskritijain0206-code&bg_color=fff7fa&color=4a3b42&title_color=c2648f&line=e893b4&point=c2648f&area_color=f8c8dc&hide_border=true&area=true" />
 </p>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=f8c8dc&height=2" width="100%"/></p>
+
+## Contribution Graph
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sanskritijain0206-code&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1" />
+  <img width="100%" src="./profile-3d-contrib/profile-pink.svg" alt="3D contribution graph" />
 </p>
-
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
-
-## 🌆 My Pink Contribution City
-
-<p align="center">
-  <img width="100%" src="./profile-3d-contrib/profile-pink.svg" alt="3D contribution city" />
-</p>
-
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
-
-## 🐍 Pink Snake Eating My Contributions
 
 <p align="center">
   <picture>
@@ -185,13 +176,12 @@ Compares ride fares and suggests optimized travel options.
   </picture>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=f8c8dc&height=2" width="100%"/></p>
 
 <p align="center">
-  <i>"Code it. Build it. Fly it."</i> 🚀💖<br/>
-  <b>Thanks for visiting my profile!</b> 📍 Bengaluru, India
+  <i>Thanks for visiting my profile.</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b5179e,50:ff4d9d,100:ffafcc&height=130&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f4b6cc,50:f8c8dc,100:fdeef3&height=110&section=footer" width="100%"/>
 </p>
