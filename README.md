@@ -16,35 +16,41 @@
 
 ## About Me
 
-I am a Computer Science student passionate about building real-world systems in web development, robotics, and AI-based applications. I enjoy turning ideas into working products and working on systems that combine **software + hardware**.
+I am a B.Tech Computer Science student at **Newton School of Technology, Bengaluru**, focused on full stack development, robotics, and AI-driven applications. I enjoy building complete, real-world products, from responsive web interfaces and secure backend APIs to autonomous systems that bring software and hardware together.
+
+I am currently strengthening my backend and system-level skills, and I am seeking a **software engineering internship at a product-based technology company**.
 
 <table>
 <tr>
-<td width="60%">
+<td width="62%" valign="top">
 
-```js
-const sanskriti = {
-  location:   "Bengaluru, India",
-  education:  "B.Tech CSE @ Newton School of Technology",
-  focus:      ["Full Stack Development", "DSA", "Autonomous Robotics"],
-  roles:      ["Robotics & AI Enthusiast", "Full Stack Developer", "Problem Solver"],
-  stack:      ["Next.js", "TypeScript", "Supabase", "Docker", "AWS"],
-  learning:   ["Node.js", "Backend Development"],
-  hardware:   ["Arduino", "Computer Vision"],
-  goal:       "Internship at a top product-based tech company",
-  reachMe:    "sanskritijain0307@gmail.com"
-};
-```
+**Core Skills**
+
+| Area | Skills |
+|:--|:--|
+| **Languages** | Python, C++, JavaScript, TypeScript, SQL, HTML, CSS |
+| **Frontend** | React.js, Next.js, Responsive UI, Figma |
+| **Backend** | REST APIs, JWT Authentication, Firebase, Node.js *(learning)* |
+| **Databases** | PostgreSQL, MongoDB, Supabase |
+| **Cloud & DevOps** | Docker, AWS, Git, GitHub, npm, Linux |
+| **Robotics** | Arduino, Computer Vision, Hardware–Software Integration |
+| **CS Fundamentals** | Data Structures & Algorithms, OOP, DBMS, Analysis & Design of Algorithms |
 
 </td>
-<td width="40%" valign="top">
+<td width="38%" valign="top">
 
-**Achievements**
+**Highlights**
 
 - **1st Place** — RoboSoccer Competition
 - **1st Place** — College Hackathon (Kickstart)
 - **Top 74 Teams in India** — IRoC-U 2026
 - **Member** — Robotics & AI/ML Club
+
+**Location**
+Bengaluru, India
+
+**Contact**
+sanskritijain0307@gmail.com
 
 </td>
 </tr>
