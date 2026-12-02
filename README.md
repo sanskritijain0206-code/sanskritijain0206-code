@@ -1,23 +1,23 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Sanskriti%20Jain&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20Robotics%20%E2%80%A2%20AI&descAlignY=58&descSize=20" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffafcc,50:ff4d9d,100:b5179e&height=240&section=header&text=Sanskriti%20Jain&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9C%A8%20Full%20Stack%20%E2%80%A2%20Robotics%20%E2%80%A2%20AI%20%E2%9C%A8&descAlignY=58&descSize=20" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/sanskritijain0206-code">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Sanskriti+%F0%9F%91%8B;CS+Student+%40+Newton+School+of+Technology;Full+Stack+Developer+%F0%9F%92%BB;Robotics+%26+AI+Enthusiast+%F0%9F%A4%96;Building+drones+that+land+themselves+%F0%9F%9A%81" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF4FA3&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Sanskriti+%F0%9F%92%96;CS+Student+%40+Newton+School+of+Technology;Full+Stack+Developer+%F0%9F%92%BB;Robotics+%26+AI+Enthusiast+%F0%9F%A4%96;Building+drones+that+land+themselves+%F0%9F%9A%81" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/sanskriti-jain0206"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:sanskritijain0307@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=sanskritijain0206-code&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS"/>
+  <a href="https://linkedin.com/in/sanskriti-jain0206"><img src="https://img.shields.io/badge/LinkedIn-ff4fa3?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:sanskritijain0307@gmail.com"><img src="https://img.shields.io/badge/Gmail-ff79c6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=sanskritijain0206-code&style=for-the-badge&color=ff4fa3&label=PROFILE+VIEWS"/>
 </p>
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
 
-## 🧑‍🚀 About Me
+## 💗 About Me
 
 > I am a Computer Science student passionate about building real-world systems in web development, robotics, and AI-based applications. I enjoy turning ideas into working products and working on systems that combine **software + hardware**.
 
@@ -51,15 +51,15 @@ const sanskriti = {
 </tr>
 </table>
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
 
-## 🛠️ Tech Arsenal
+## 🌸 Tech Arsenal
 
 <p align="center"><b>💻 Languages</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,html,css&theme=dark" />
   <br/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-ff4fa3?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
 <p align="center"><b>🎨 Frontend & Design</b></p>
@@ -71,8 +71,8 @@ const sanskriti = {
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,firebase&theme=dark" />
   <br/>
-  <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JWT_Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_APIs-ff69b4?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JWT_Auth-c2185b?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
 </p>
 
 <p align="center"><b>🗄️ Databases</b></p>
@@ -92,15 +92,15 @@ const sanskriti = {
 
 <p align="center"><b>📚 CS Fundamentals</b></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/DSA-8b5cf6?style=for-the-badge&logo=thealgorithms&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OOP-6366f1?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DBMS-0ea5e9?style=for-the-badge&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ADA-ec4899?style=for-the-badge&logo=wolframmathematica&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DSA-ff4fa3?style=for-the-badge&logo=thealgorithms&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OOP-ff69b4?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DBMS-e0408f?style=for-the-badge&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ADA-c2185b?style=for-the-badge&logo=wolframmathematica&logoColor=white"/>
 </p>
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
 
-## 🚀 Featured Projects
+## 💫 Featured Projects
 
 <table>
 <tr>
@@ -113,10 +113,10 @@ Real-time collaborative web platform for user interaction in a shared digital sp
 - Focused on clean UX and smooth interaction
 - Backend integration & deployment underway
 
-![status](https://img.shields.io/badge/Frontend-Done-22c55e?style=flat-square)
-![status](https://img.shields.io/badge/Backend_%26_Deploy-In_Progress-f59e0b?style=flat-square)
+![status](https://img.shields.io/badge/Frontend-Done-ff79c6?style=flat-square)
+![status](https://img.shields.io/badge/Backend_%26_Deploy-In_Progress-ffafcc?style=flat-square)
 
-<a href="https://github.com/sanskritijain0206-code/NexTalk"><img src="https://img.shields.io/badge/View_Repo-8b5cf6?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/sanskritijain0206-code/NexTalk"><img src="https://img.shields.io/badge/View_Repo-ff4fa3?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="33%" valign="top">
@@ -127,8 +127,8 @@ Autonomous drone landing & docking system, built with an 8-member team.
 - Python, ROS, Arduino, sensors & C++
 - Real-time hardware + software integration
 
-![badge](https://img.shields.io/badge/Top_74_Teams-India-ef4444?style=flat-square)
-![badge](https://img.shields.io/badge/Robotics-Autonomy-3b82f6?style=flat-square)
+![badge](https://img.shields.io/badge/Top_74_Teams-India-ff4fa3?style=flat-square)
+![badge](https://img.shields.io/badge/Robotics-Autonomy-c2185b?style=flat-square)
 
 </td>
 <td width="33%" valign="top">
@@ -139,59 +139,59 @@ Compares ride fares and suggests optimized travel options.
 - Tackles real-world travel cost optimization
 - Focus on APIs + intelligent routing logic
 
-![status](https://img.shields.io/badge/Status-In_Progress-f59e0b?style=flat-square)
+![status](https://img.shields.io/badge/Status-In_Progress-ffafcc?style=flat-square)
 
 </td>
 </tr>
 </table>
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats 💕
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sanskritijain0206-code&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskritijain0206-code&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sanskritijain0206-code&show_icons=true&bg_color=1a0010&title_color=ff4fa3&icon_color=ff79c6&text_color=ffd6e8&ring_color=ff4fa3&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskritijain0206-code&layout=compact&bg_color=1a0010&title_color=ff4fa3&icon_color=ff79c6&text_color=ffd6e8&ring_color=ff4fa3&hide_border=true&langs_count=6" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sanskritijain0206-code&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=sanskritijain0206-code&hide_border=true&background=1A0010&ring=FF4FA3&fire=FF79C6&currStreakLabel=FF4FA3&sideLabels=FFB3D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFB3D9&stroke=FF4FA3" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanskritijain0206-code&theme=tokyo-night&hide_border=true&area=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sanskritijain0206-code&bg_color=1a0010&color=ffb3d9&title_color=ff4fa3&line=ff4fa3&point=ffffff&area_color=ff4fa3&hide_border=true&area=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sanskritijain0206-code&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
+  <img src="https://github-profile-trophy.vercel.app/?username=sanskritijain0206-code&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1" />
 </p>
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
 
-## 🌃 My Contribution City
+## 🌆 My Pink Contribution City
 
 <p align="center">
-  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution city" />
+  <img width="100%" src="./profile-3d-contrib/profile-pink.svg" alt="3D contribution city" />
 </p>
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
 
-## 🐍 Contribution Snake
+## 🐍 Pink Snake Eating My Contributions
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanskritijain0206-code/sanskritijain0206-code/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/sanskritijain0206-code/sanskritijain0206-code/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanskritijain0206-code/sanskritijain0206-code/output/github-contribution-grid-snake-pink-dark.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/sanskritijain0206-code/sanskritijain0206-code/output/github-contribution-grid-snake-pink.svg" />
   </picture>
 </p>
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffafcc,50:ff4d9d,100:b5179e&height=4" width="100%"/></p>
 
 <p align="center">
-  <i>"Code it. Build it. Fly it."</i> 🚀<br/>
+  <i>"Code it. Build it. Fly it."</i> 🚀💖<br/>
   <b>Thanks for visiting my profile!</b> 📍 Bengaluru, India
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:b5179e,50:ff4d9d,100:ffafcc&height=130&section=footer" width="100%"/>
 </p>

@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-pink.svg",
+  "backgroundColor": "#1a0010",
+  "foregroundColor": "#ffd6e8",
+  "strongColor": "#ff4fa3",
+  "weakColor": "#ffb3d9",
+  "radarColor": "#ff4fa3",
+  "growingAnimation": true,
+  "contribColors": ["#3a1028", "#7a1d52", "#c2185b", "#ff4fa3", "#ffafcc"]
+}
