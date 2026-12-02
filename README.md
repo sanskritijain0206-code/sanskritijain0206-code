@@ -147,8 +147,8 @@ Compares ride fares and suggests optimized travel options.
 ## GitHub Stats
 
 <p align="center">
-  <img height="180" src="./profile-stats/stats.svg" alt="GitHub stats" />
-  <img height="180" src="./profile-stats/top-langs.svg" alt="Top languages" />
+  <img width="49%" src="./profile-stats/stats.svg" alt="GitHub stats" />
+  <img width="49%" src="./profile-stats/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
