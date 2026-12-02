@@ -22,22 +22,7 @@ I am currently strengthening my backend and system-level skills, and I am seekin
 
 <table>
 <tr>
-<td width="62%" valign="top">
-
-**Core Skills**
-
-| Area | Skills |
-|:--|:--|
-| **Languages** | Python, C++, JavaScript, TypeScript, SQL, HTML, CSS |
-| **Frontend** | React.js, Next.js, Responsive UI, Figma |
-| **Backend** | REST APIs, JWT Authentication, Firebase, Node.js *(learning)* |
-| **Databases** | PostgreSQL, MongoDB, Supabase |
-| **Cloud & DevOps** | Docker, AWS, Git, GitHub, npm, Linux |
-| **Robotics** | Arduino, Computer Vision, Hardware–Software Integration |
-| **CS Fundamentals** | Data Structures & Algorithms, OOP, DBMS, Analysis & Design of Algorithms |
-
-</td>
-<td width="38%" valign="top">
+<td width="60%" valign="top">
 
 **Highlights**
 
@@ -45,6 +30,9 @@ I am currently strengthening my backend and system-level skills, and I am seekin
 - **1st Place** — College Hackathon (Kickstart)
 - **Top 74 Teams in India** — IRoC-U 2026
 - **Member** — Robotics & AI/ML Club
+
+</td>
+<td width="40%" valign="top">
 
 **Location**
 Bengaluru, India
