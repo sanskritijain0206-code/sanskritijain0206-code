@@ -19,6 +19,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/settings/pink-3d.json
+      - run: python3 .github/scripts/recolor_3d.py
       - name: Commit & Push
         run: |
           git config user.name github-actions
