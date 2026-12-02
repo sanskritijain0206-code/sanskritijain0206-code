@@ -33,6 +33,7 @@ const sanskriti = {
   education:  "B.Tech CSE @ Newton School of Technology",
   focus:      ["Full Stack Development", "DSA", "Autonomous Robotics"],
   roles:      ["Robotics & AI Enthusiast", "Full Stack Developer", "Problem Solver"],
+  stack:      ["Next.js", "TypeScript", "Supabase", "Docker", "AWS"],
   learning:   ["Node.js", "Backend Development"],
   hardware:   ["Arduino", "Computer Vision"],
   goal:       "Internship at a top product-based tech company 🎯",
@@ -57,19 +58,47 @@ const sanskriti = {
 
 ## 🛠️ Tech Arsenal
 
-<p align="center"><b>Languages</b></p>
+<p align="center"><b>💻 Languages</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,cpp,html,css&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,html,css&theme=dark" />
+  <br/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-<p align="center"><b>Frontend & Backend</b> <sub>(React.js · Node.js — currently learning)</sub></p>
+<p align="center"><b>🎨 Frontend & Design</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,figma&theme=dark" />
 </p>
 
-<p align="center"><b>Tools & Platforms</b></p>
+<p align="center"><b>⚙️ Backend & APIs</b> <sub>(Node.js — currently learning)</sub></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino,opencv&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=nodejs,firebase&theme=dark" />
+  <br/>
+  <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JWT_Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+</p>
+
+<p align="center"><b>🗄️ Databases</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase&theme=dark" />
+</p>
+
+<p align="center"><b>☁️ DevOps & Cloud</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,aws,npm&theme=dark" />
+</p>
+
+<p align="center"><b>🤖 Robotics & Tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=arduino,opencv,ros,git,github,vscode,linux&theme=dark" />
+</p>
+
+<p align="center"><b>📚 CS Fundamentals</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/DSA-8b5cf6?style=for-the-badge&logo=thealgorithms&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OOP-6366f1?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DBMS-0ea5e9?style=for-the-badge&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ADA-ec4899?style=for-the-badge&logo=codeforces&logoColor=white"/>
 </p>
 
 ---
