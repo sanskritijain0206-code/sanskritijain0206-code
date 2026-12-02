@@ -1,11 +1,11 @@
 {
   "type": "normal",
   "fileName": "profile-pink.svg",
-  "backgroundColor": "#1a0010",
-  "foregroundColor": "#ffd6e8",
-  "strongColor": "#ff4fa3",
-  "weakColor": "#ffb3d9",
-  "radarColor": "#ff4fa3",
+  "backgroundColor": "#fff7fa",
+  "foregroundColor": "#4a3b42",
+  "strongColor": "#c2648f",
+  "weakColor": "#9a8a90",
+  "radarColor": "#e893b4",
   "growingAnimation": true,
-  "contribColors": ["#3a1028", "#7a1d52", "#c2185b", "#ff4fa3", "#ffafcc"]
+  "contribColors": ["#f3e9ed", "#fbdce8", "#f4b6cc", "#e893b4", "#d6729c"]
 }
